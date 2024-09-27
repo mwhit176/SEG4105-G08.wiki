@@ -11,4 +11,9 @@ Juan Ramirez
 Tony Tam\
 Jacob Pilon\
 Fatemeh Omidi\
+### Responsibilities
+ * Implementing the features
+ * Designing the features
+ * Testing the features
+ * Completing the tasks assigned to them during the sprint
 
