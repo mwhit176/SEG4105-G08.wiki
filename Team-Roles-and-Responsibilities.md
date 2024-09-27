@@ -7,6 +7,6 @@ Matt White
 Juan Ramirez
 
 ## Developers
-Tony Tam
-Jacon Pilon
-Fatemeh Odimi
+Tony Tam\
+Jacob Pilon\
+Fatemeh Omidi
