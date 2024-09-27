@@ -1,5 +1,3 @@
-# Team Roles and Responsibilities
-
 ## Product Owner
 Matt White
 
