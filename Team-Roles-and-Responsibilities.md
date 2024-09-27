@@ -10,7 +10,7 @@ Juan Ramirez
 ## Developers
 Tony Tam\
 Jacob Pilon\
-Fatemeh Omidi\
+Fatemeh Omidi
 ### Responsibilities
  * Implementing the features
  * Designing the features
