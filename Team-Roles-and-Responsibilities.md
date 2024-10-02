@@ -23,3 +23,21 @@ Fatemeh Omidi
  * Testing the features
  * Completing the tasks assigned to them during the sprint
 
+**Tony Tam**  
+- **Primary Focus:** Stockfish AI Integration  
+  - Integrate the Stockfish engine to enable "Play vs AI" functionality.  
+  - Handle communication between the game logic and AI, ensuring moves are validated.  
+  - Implement player statistics updates based on AI matches.  
+
+**Jacob Pilon**  
+- **Primary Focus:** UI/UX Enhancement  
+  - Develop the UI for "Play vs AI" mode, ensuring intuitive player interaction.  
+  - Refine and update existing UI components for improved functionality.  
+  - Conduct usability testing and gather feedback for continuous improvement.  
+
+**Fatemeh Omidi**  
+- **Primary Focus:** Game Logic & Feature Implementation  
+  - Implement missing chess rules like castling, en passant, and promotion.  
+  - Manage draw conditions, including 3-fold repetition and the 50-move rule.  
+  - Ensure compatibility and correctness of gameplay rules within the existing codebase.
+
