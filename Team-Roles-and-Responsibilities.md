@@ -37,5 +37,11 @@ Fatemeh Omidi
   - Refine and update existing UI components for improved functionality.  
   - Conduct usability testing and gather feedback for continuous improvement. 
 
+### Key Stakeholders
+- **Professor (Course Instructor):** Provides feedback and final approval of the project.
+- **Teaching Assistant (TA):** Offers guidance and evaluates project deliverables.
+- **ChessOOP Users (Students and Developers):** End users who benefit from the new AI feature and UI improvements.
+- **Team Members:** Impacted by the development process and responsible for project success.
+
 
 
