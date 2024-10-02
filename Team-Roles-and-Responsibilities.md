@@ -18,26 +18,24 @@ Tony Tam\
 Jacob Pilon\
 Fatemeh Omidi
 ### Responsibilities
- * Implementing the features
- * Designing the features
- * Testing the features
- * Completing the tasks assigned to them during the sprint
+**Tony Tam**
+- **Primary Focus:** Game Logic & Feature Implementation  
+  - Implement missing chess rules like Castling, En Passant, and Promotion.  
+  - Manage draw conditions, including 3-fold repetition and the 50-move rule.  
+  - Ensure compatibility and correctness of gameplay rules within the existing codebase.
 
-**Tony Tam**  
+**Jacob Pilon** 
 - **Primary Focus:** Stockfish AI Integration  
   - Integrate the Stockfish engine to enable "Play vs AI" functionality.  
   - Handle communication between the game logic and AI, ensuring moves are validated.  
   - Implement player statistics updates based on AI matches.  
+ 
 
-**Jacob Pilon**  
+**Fatemeh Omidi**  
 - **Primary Focus:** UI/UX Enhancement  
   - Develop the UI for "Play vs AI" mode, ensuring intuitive player interaction.  
   - Refine and update existing UI components for improved functionality.  
-  - Conduct usability testing and gather feedback for continuous improvement.  
+  - Conduct usability testing and gather feedback for continuous improvement. 
 
-**Fatemeh Omidi**  
-- **Primary Focus:** Game Logic & Feature Implementation  
-  - Implement missing chess rules like castling, en passant, and promotion.  
-  - Manage draw conditions, including 3-fold repetition and the 50-move rule.  
-  - Ensure compatibility and correctness of gameplay rules within the existing codebase.
+
 
