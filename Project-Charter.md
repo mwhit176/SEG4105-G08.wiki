@@ -44,11 +44,11 @@ Professor and Dev Team (delete this section?)
 - Having the option to promote a pawn when it reaches the other side
 - Being able to select an option to play against an AI in the GUI
 - Being able to play a full game against Stockfish.
-- Being able to draw a game through completing the conditions of a draw condition (eg. 50 move rule, dead position, 3 fold rep)
+- Being able to draw a game through completing the conditions of a draw condition (eg. 50 move rule, dead position, 3 fold rep) \
 **Product Quality:**
 - Ensure proper software architecture practices are implemented
 - Ensure that appropriate testing is performed on the code.
-- Ensure that proper Java naming conventions and practices are used when creating and modifying the code.
+- Ensure that proper Java naming conventions and practices are used when creating and modifying the code. \
 **Stakeholder Approval:**
 - Schedule a demonstration with the stakeholder to verify the satisfaction of their criteria and features.
 
