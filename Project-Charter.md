@@ -63,6 +63,12 @@ Professor and Dev Team (delete this section?)
 | Nov 20th | Full integration and final release |
 
 ## Communication Plan
-
+| Artifact | Participants | Purpose | Frequency | Method of Delivery | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Daily Scrum | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Determine current progress on the various tasks assigned to each team member. <br><br>Determine blockers and start steps to address them. | Once a week | Message updates on team discord | Due to the team not being expected to work on the project every day a daily scrum would be redundant. Thus a less frequent meeting was decided. Furthermore, since the team can work on the project at any time and the team’s schedule varies based on classes, jobs, and other responsibilities, a flexible update mechanism was deemed more appropiate.. |
+| Sprint Retrospective | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Decide on improvements to the sprint process. <br><br>Document decisions and reasoning for changes to the scrum process. | Once a week, during lab session | In person | |
+| Sprint Planning | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Agree on a sprint goal. <br><br>Determine tasks from the backlog for the next sprint. | Once a week, during lab session | In person | |
+| Sprint Review | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Update product backlog based on the experience of previous sprint or event. | Once a week, during lab session | In person | |
+| Project Update | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Give the TA an update on the status of the project. <br><br>Provide a space for team members to clarify any questions for the TA. | Once a week, during lab session | In person | |
 
 ## Tools & Resources
