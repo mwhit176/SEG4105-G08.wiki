@@ -18,14 +18,45 @@
   - Setting the difficulty of the AI
 
 ## Scope
+### **Within Scope:**
+- Added improved chess functionality (Checkmate, Draw, En Passant, etc)
+- Stockfish AI implementation successfully
+- Player statistics are tracked properly
+- Improving upon the java codebase and refactoring poorly written functions
+### **Out of Scope:**
+- Advanced AI features (e.g., advanced chess algorithms to evaluate the best move)
+- Online play (should stay only local multiplayer)
+- Mobile compatibility (we want it to stay only on desktops)
+- User accounts
+
+## Team Roles and Responsibilities
+TODO: Copy from other page
 
 ## Risk Assessment
 
 ## Project Stakeholders
+Professor and Dev Team (delete this section?)
 
 ## Success Criteria
+**Feature Completion Metrics:**
+- Being able to play a game that ends in a stalemate
+- Having the option to castle when it is a legal move
+- Having the option to promote a pawn when it reaches the other side
+- Being able to select an option to play against an AI in the GUI
+- Being able to play a full game against Stockfish.
+- Being able to draw a game through completing the conditions of a draw condition (eg. 50 move rule, dead position, 3 fold rep)
+**Product Quality:**
+- Ensure proper software architecture practices are implemented
+- Ensure that appropriate testing is performed on the code.
+- Ensure that proper Java naming conventions and practices are used when creating and modifying the code.
+**Stakeholder Approval:**
+- Schedule a demonstration with the stakeholder to verify the satisfaction of their criteria and features.
 
 ## Timeline/Release Plan
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 ## Communication Plan
 
