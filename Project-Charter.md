@@ -33,6 +33,11 @@
 TODO: Copy from other page
 
 ## Risk Assessment
+| Risk | Probability of Occurrence | Potential Impact | Potential Mitigation Strategies |
+| -------- | -------- | -------- | -------- |
+| Poor architecture of original project | Medium | Medium | <ul><li>Create architecture documents to get a better understanding of current architecture.</li></ul> |
+| Varying levels of domain knowledge | Medium | Low | <ul><li>Have team members with higher domain knowledge take on tasks that require a deeper understanding of the domain.</li><li>Identify resources for team members to learn more about the domain</li></ul> |
+| Java Version Compatibility | Medium | Low | <ul><li>Assign a team member early in the process upgrade the Java version of the project to a current stable version.</li></ul> |
 
 ## Project Stakeholders
 Professor and Dev Team (delete this section?)
