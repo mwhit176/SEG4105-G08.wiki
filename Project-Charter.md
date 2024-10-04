@@ -53,11 +53,16 @@ Professor and Dev Team (delete this section?)
 - Schedule a demonstration with the stakeholder to verify the satisfaction of their criteria and features.
 
 ## Timeline/Release Plan
-| First Header  | Second Header |
+| Week | Release |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Oct 9th | Product Backlog is finalized |
+| Oct 23rd | Sprint planning document |
+| Oct 30th | <ul><li>Risk Management plan</li><li>Initial feature implementation or user story completion</li><li>Development begins</li></ul> |
+| Nov 6th | Continued development and integration |
+| Nov 13th | Finalization of feature implementation and testing |
+| Nov 20th | Full integration and final release |
 
 ## Communication Plan
+
 
 ## Tools & Resources
