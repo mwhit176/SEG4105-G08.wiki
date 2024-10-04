@@ -72,3 +72,11 @@ Professor and Dev Team (delete this section?)
 | Project Update | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Give the TA an update on the status of the project. <br><br>Provide a space for team members to clarify any questions for the TA. | Once a week, during lab session | In person | |
 
 ## Tools & Resources
+| Tool   | Purpose   |  
+|---|---|
+|   Git | Version and Source Code Control  |   
+|  GitHub |  Repository hosting and merging tools, documentation | 
+| Jira | Issue tracking and task management | 
+| Java | Language in which the project is programmed | 
+| Stockfish | Open-source AI chess bot | 
+| Eclipse IDE | Java IDE for programming | 
