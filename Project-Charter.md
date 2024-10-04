@@ -112,7 +112,7 @@ Fatemeh Omidi
 | Sprint Retrospective | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Decide on improvements to the sprint process. <br><br>Document decisions and reasoning for changes to the scrum process. | Once a week, during lab session | In person | |
 | Sprint Planning | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Agree on a sprint goal. <br><br>Determine tasks from the backlog for the next sprint. | Once a week, during lab session | In person | |
 | Sprint Review | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Update product backlog based on the experience of previous sprint or event. | Once a week, during lab session | In person | |
-| Project Update | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul>| Give the TA an update on the status of the project. <br><br>Provide a space for team members to clarify any questions for the TA. | Once a week, during lab session | In person | |
+| Project Update | <ul><li>Matt White</li><li>Juan Ramirez</li><li>Tony Tam</li><li>Jacob Pilon</li><li>Fatemeh Omidi</li></ul><li>Shabnam Hassaniahari</li></ul>| Give the TA an update on the status of the project. <br><br>Provide a space for team members to clarify any questions for the TA. | Once a week, during lab session | In person | |
 
 ## Tools & Resources
 | Tool   | Purpose   |  
