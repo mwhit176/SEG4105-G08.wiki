@@ -1,5 +1,3 @@
-# Project Charter
-
 ## Objectives
 **Main Feature**: Add Play vs. AI mode to ChessOOP
 - Integrate Stockfish, an open-source chess AI, into ChessOOP
