@@ -6,6 +6,7 @@ The goal of our first sprint is to situate ourselves and begin preperation on ou
 ## Dependencies and Risks
 
 ## Definition of Done
+When completed the feature should pass all of the unit test, have been reviewed by the developers for syntax and logic errors, reviewed by the product owner for correctness and pass a round of play-testing where we attempt to perform the new features in an actual round of chess
 
 ## Review and Approval Process
 At the end of Sprint 1, a sprint review will be conducted with the Product Owner and Scrum Master to assess the completed work. During this review, each completed user story will be presented, demonstrating the functionality and ensuring it meets the "Definition of Done" criteria.
