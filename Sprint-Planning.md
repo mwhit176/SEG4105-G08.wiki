@@ -25,7 +25,7 @@ Task assignments was done based on the knowledge of the subject of each team mem
 Details can be found on the project [Jira](https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible).
 
 ## Sprint Duration and Timeline
-Sprints will be 1 week in duration. Sprint 1 begins October 25th 2024 and will finish November 1st.
+Sprints will be 1 week in duration. Sprint 1 begins October 25th 2024 and will finish November 1st. Initially the plan was to start sprint 1 on October 18th 2024, however due to a mix up this was missed. After a discussion with the professor it was decided that we can simply refactor the process to fit our project goals within the timeline. 
 
 ## Dependencies and Risks
 
