@@ -29,8 +29,18 @@ Sprints will be 1 week in duration. Sprint 1 begins October 25th 2024 and will f
 
 ## Dependencies and Risks
 ### Dependencies
-CAI-12, CAI-10, CAI-11, CAI-9 are dependent on CAI-38
-CAI-5, CAI-7, CAI-8 are dependent on CAI-23
+CAI-38: Implement Generic Draw Functionality
+Dependants:
+* CAI-9: Implement Stalemate
+* CAI-10: Implement 3-Fold Repetition Draw Condition
+* CAI-11: Implement 50 Move Rule Draw Condition
+* CAI-12: Implement Dead Position Draw Condition
+
+CAI-23: Investigate and Rework ChessOOP Architecture
+Dependants:
+* CAI-5: Implement Castling
+* CAI-7: Implement En Passant
+* CAI-8: Implement Piece Promotion
 
 ### Risks
 One of the risks involved in this sprint is our level of domain knowledge of chess becoming a limiting factor to how efficiently we can work on the feature. This is a low impact risk. In order to mitigate this risk we assigned the tasks that involve core game mechanics to the members with the most knowledge of the game. Another risk in this sprint is the poor architecture of the existing project. This is a medium impact risk. In order to mitigate this one person has been assigned to inspect and rework the existing architecture as needed. Their findings and changes will be outlined in a document.
