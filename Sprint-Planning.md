@@ -4,15 +4,28 @@ The goal of our first sprint is to situate ourselves and begin preparation on ou
 
 ## Sprint Backlog
 The sprint backlog can be found in the team Jira: https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible
-![image](https://github.com/user-attachments/assets/b02834e8-bcde-45fc-9c3a-ac754d46d339)
+![image](https://github.com/user-attachments/assets/6c803b97-c228-4676-83e9-7952f82f3468)
+
 ## Task Assignments
 The task assignments can be found in the team Jira: https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible
-![image](https://github.com/user-attachments/assets/e1363c83-d53a-4dcb-ad03-e150cc59a487)
+![image](https://github.com/user-attachments/assets/030aa3ae-37ac-49e2-87f9-3d5d7520cdd1)
+
 ## Task Breakdown
 
-The user story breakdown can be found in the team Jira: https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible
+The user story breakdown can be found in the team [Jira](https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible).
+
 The main user story task breakdown is:
 ![image](https://github.com/user-attachments/assets/a402515d-7c0d-489e-acb7-643662e1e462)
+
+## Effort Estimates:
+For effort estimates we used story points. Values were assigned based on the amount of work relative to other tasks. You can find effort estimates in the project [Jira](https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible).
+
+## Task Assignments
+Task assignments was done based on the knowledge of the subject of each team member giving high priority and difficulty task to team members with more experience.
+Details can be found on the project [Jira](https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible).
+
+## Sprint Duration and Timeline
+Sprints will be 1 week in duration. Sprint 1 begins October 25th 2024 and will finish November 1st.
 
 ## Dependencies and Risks
 
