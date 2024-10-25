@@ -1,6 +1,6 @@
 # Sprint Planning
 ## Sprint Goal
-The goal of our first sprint is to situate ourselves and begin preparation on our user stories. Many of us are still not familiar with the codebase so are taking on a little bit of a reduced load (one large and one small task) to give ourselves time to understand the code base. This is just the beginning so ideally we begin to ramp up for our next sprint and build momentum. We are aiming to implement minor but important features this sprint across multiple user stories (as each member is specializing in one aspect of the project).
+The goal of our first sprint is to situate ourselves and begin preparation on our user stories. Many of us are still not familiar with the codebase so are taking on a little bit of a reduced load (one large and one small task) to give ourselves time to understand the code base. This is just the beginning so ideally we begin to ramp up for our next sprint and build momentum. We are aiming to implement minor but important features.
 
 ## Sprint Backlog
 The sprint backlog can be found in the team Jira: https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible
