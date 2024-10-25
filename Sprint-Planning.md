@@ -28,7 +28,12 @@ Details can be found on the project [Jira](https://seg4105-group-g08.atlassian.n
 Sprints will be 1 week in duration. Sprint 1 begins October 25th 2024 and will finish November 1st. Initially the plan was to start sprint 1 on October 18th 2024, however due to a mix up this was missed. After a discussion with the professor it was decided that we can simply refactor the process to fit our project goals within the timeline. 
 
 ## Dependencies and Risks
+### Dependencies
+CAI-12, CAI-10, CAI-11, CAI-9 are dependent on CAI-38
+CAI-5, CAI-7, CAI-8 are dependent on CAI-23
 
+### Risks
+One of the risks involved in this sprint is our level of domain knowledge of chess becoming a limiting factor to how efficiently we can work on the feature. This is a low impact risk. In order to mitigate this risk we assigned the tasks that involve core game mechanics to the members with the most knowledge of the game. Another risk in this sprint is the poor architecture of the existing project. This is a medium impact risk. In order to mitigate this one person has been assigned to inspect and rework the existing architecture as needed. Their findings and changes will be outlined in a document.
 
 ## Definition of Done
 When completed the feature should pass all of the unit test, have been reviewed by the developers for syntax and logic errors, reviewed by the product owner for correctness and pass a round of play-testing where we attempt to perform the new features in an actual round of chess
