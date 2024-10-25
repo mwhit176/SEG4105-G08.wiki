@@ -8,7 +8,8 @@ The sprint backlog can be found in the team Jira: https://seg4105-group-g08.atla
 ## Task Assignments
 The task assignments can be found in the team Jira: https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible
 ![image](https://github.com/user-attachments/assets/e1363c83-d53a-4dcb-ad03-e150cc59a487)
-##Task Breakdown
+## Task Breakdown
+
 The user story breakdown can be found in the team Jira: https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/backlog?epics=visible
 The main user story task breakdown is:
 ![image](https://github.com/user-attachments/assets/a402515d-7c0d-489e-acb7-643662e1e462)
