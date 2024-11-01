@@ -1,7 +1,7 @@
 # Risk Management
 
 ## Risk Management Objective
-Our Risk Management Plan is a detailed documentation of the risks involved in our project that our team has identified as well as our plans to mitigate and manage these risks.
+Our Risk Management Plan is a detailed documentation of the risks involved in our project that our team has identified as well as a detailed look at our plans mitigate and manage these risks.
 
 ## Risk Inventory 
 
