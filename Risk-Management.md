@@ -16,44 +16,44 @@ Our risk management plan is a detailed documentation of the risks involved in ou
 For each risk, we outline potential causes, affected areas, and impact severity:
 
 * **Third-Party API Integration**
-  - **Potential Causes**: Compatibility issues, API changes, or third-party server problems.
-  - **Affected Areas**: Game features reliant on the external engine, e.g., "Play vs AI".
-  - **Impact Severity**: _High_. Integration failure or instability could affect core features and user experience.
+  - **Potential Causes**: Issues with compatibility of the third-party chess engine, API version changes, or problems with third-party servers.
+  - **Affected Areas**: Game features relying on the external engine, such as "Play vs AI".
+  - **Impact Severity**: High. Integration failure or instability could affect core features and user experience.
 
 * **Technical Debt**
-  - **Potential Causes**: Poor legacy project structure or outdated code.
-  - **Affected Areas**: Code maintainability and ease of adding new features.
-  - **Impact Severity**: _Medium_. Messy code could make new features harder to add and introduce bugs.
+  - **Potential Causes**: Poor structure in the original project or old code that hasn't been updated
+  - **Affected Areas**: The overall ease of maintaining the code and adding new features.
+  - **Impact Severity**: Medium. Outdated or messy code could make adding new features harder and lead to bugs during updates.
 
 * **Miscommunication Between Team Members**
-  - **Potential Causes**: Lack of documentation, differing interpretations of requirements, poor communication.
-  - **Affected Areas**: Task allocation, implementation, deliverable quality.
-  - **Impact Severity**: _Medium_. Miscommunication could lead to redundant work or conflicting changes.
+  - **Potential Causes**: Lack of documentation, different understandings of requirements, or failure to communicate changes clearly.
+  - **Affected Areas**: Task allocation, feature implementation, and quality of deliverables.
+  - **Impact Severity**: Medium. Miscommunication could lead to redundant work or conflicting changes.
 
 * **Dependency on External Tools**
   - **Potential Causes**: Issues with Java upgrades or compatibility with other tools.
   - **Affected Areas**: Build process, team workflow, feature compatibility.
-  - **Impact Severity**: _Medium_. Version mismatches may delay development if environments or tools need reconfiguration.
+  - **Impact Severity**: Medium. Version mismatches may delay development if environments or tools need reconfiguration.
 
 * **Incomplete Testing**
   - **Potential Causes**: Limited time or team availability for testing.
-  - **Affected Areas**: Project stability and feature quality.
-  - **Impact Severity**: _High_. Insufficient testing could lead to bugs, impacting user trust.
+  - **Affected Areas**: Feature quality and overall stability of the project.
+  - **Impact Severity**: High. Not testing enough could lead to bugs and reduce user trust in the product.
 
 * **Changes in Team Member Availability**
-  - **Potential Causes**: Personal emergencies, or other unforeseen events.
-  - **Affected Areas**: Task progress and timeline adherence.
-  - **Impact Severity**: _High_. Availability issues could delay or prevent task completion.
+  - **Potential Causes**: Personal emergencies or other unexpected events can lead to a decrease in availability.
+  - **Affected Areas**: Progress on tasks, potentially causing delays in deliverables.
+  - **Impact Severity**: High. Unexpected availability issues could result in delayed work or incomplete tasks, affecting the project timeline.
 
 * **Limited Domain Knowledge of Chess**
-  - **Potential Causes**: Varied levels of familiarity with chess.
-  - **Affected Areas**: Core game mechanics and rule implementation accuracy.
-  - **Impact Severity**: _Low_. Task assignments and resources will help mitigate knowledge gaps.
+  - **Potential Causes**: Different levels of familiarity with chess among team members, which could lead to inefficiency in implementing game features.
+  - **Affected Areas**: Development of core game mechanics and accuracy of game rules.
+  - **Impact Severity**: Low. To manage this, we assigned tasks involving core game mechanics to members with the most chess knowledge and provided resources to help others learn.
 
 * **Poor Architecture of Original Project**
-  - **Potential Causes**: Legacy project organization impedes updates and extensions.
-  - **Affected Areas**: Feature additions and maintainability.
-  - **Impact Severity**: _Medium_. One team member will inspect and improve the architecture, documenting findings.
+  - **Potential Causes**: The original project structure might be poorly organized, making it hard to extend or update.
+  - **Affected Areas**: Adding new features and keeping the code maintainable.
+  - **Impact Severity**: Medium. To handle this, one team member is responsible for inspecting and improving the architecture, and their findings will be documented.
 
 ## Effort Estimates
 **Poor Architecture of Original Project**: One person is assigned to inspect, document, and rework the existing architecture as needed. \
