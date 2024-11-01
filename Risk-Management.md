@@ -75,8 +75,55 @@ Rationale: The project currently has 82.5 story points total. Since we lost one 
 | Delayed Project Start | Fatemeh Omidi | Ensure that the product owner and scrum master keep in mind the delayed project start negotiating scope if there is not enough time to complete the project |
 
 ## Dependencies and Triggers
+* **Third-Party API Integration**
+  - **Dependencies**: .
+  - **Triggers**: .
+
+* **Technical Debt**
+  - **Dependencies**: .
+  - **Triggers**: .
+
+* **Miscommunication Between Team Members**
+  - **Dependencies**: .
+  - **Triggers**: .
+
+* **Dependency on External Tools**
+  - **Dependencies**: .
+  - **Triggers**: .
+
+* **Incomplete Testing**
+  - **Dependencies**: .
+  - **Triggers**: .
+
+* **Changes in Team Member Availability**
+  - **Dependencies**: .
+  - **Triggers**: .
+
+* **Limited Domain Knowledge of Chess**
+  - **Dependencies**: .
+  - **Triggers**: .
+
+* **Poor Architecture of Original Project**
+  - **Dependencies**: .
+  - **Triggers**: .
 
 ## Resolution Criteria
+* **Third-Party API Integration**: Resolved when the third-party engine is successfully integrated and tested under various conditions, and stable without errors for at minimum 2 sprints.
+
+* **Technical Debt**: Resolved once code has been refactored properly with maintainability in mind.
+
+* **Miscommunication Between Team Members**: Documentation is complete, we hold our weekly standups and discuss any blockers we may have. Being honest and forward is the best way to avoid miscommunication 
+
+* **Dependency on External Tools**: all team members use consistent, stable tool versions
+
+* **Incomplete Testing**: Resolved when the project has passed all defined test cases, including edge cases, and shows no critical errors.
+
+* **Changes in Team Member Availability**: all tasks are reassigned smoothly in cases of folks not being able to attend to their tasks, with no change in deadlines.
+
+* **Limited Domain Knowledge of Chess**: We play a lot of chess and learn the rules
+
+* **Poor Architecture of Original Project**: Refactored and documentation is created to fully understand all working parts of the chess game itself.
+
 
 ## Review and Approval
 Our risk management plan will be sent to and reviewed by the Product Owner for an initial approval. Then we will review our risk timeline at the end of each sprint in order to reflect on the progress of our risk mitigation tasks and to ensure that our risk management plan is on track.
