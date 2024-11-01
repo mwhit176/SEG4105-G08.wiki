@@ -75,9 +75,9 @@ Rationale: The project currently has 82.5 story points total. Since we lost one 
 | Delayed Project Start | Fatemeh Omidi | Ensure that the product owner and scrum master keep in mind the delayed project start negotiating scope if there is not enough time to complete the project |
 
 ## Dependencies and Triggers
-* **Third-Party API Integration**
-  - **Dependencies**: Completion of API research, validation of API compatibility, and successful integration testing.
-  - **Triggers**: API update notifications, server downtime, or incompatibility issues identified during integration..
+* **Stockfish API Integration**
+  - **Dependencies**: Completion of Stockfish research and validation of compatibility
+  - **Triggers**: Incompatibility issues identified during integration, which will need further investigation
 
 * **Technical Debt**
   - **Dependencies**: Existing code review and refactoring tasks, existing knowledge of old codebase.
@@ -108,7 +108,7 @@ Rationale: The project currently has 82.5 story points total. Since we lost one 
   - **Triggers**: Difficulty in implementing new features or persistent bugs tied to the old structure..
 
 ## Resolution Criteria
-* **Third-Party API Integration**: Resolved when the third-party engine is successfully integrated and tested under various conditions, and stable without errors for at minimum 2 sprints.
+* **Stockfish API Integration**: Resolved when Stockfish is successfully integrated and tested under various conditions, and stable without errors.
 
 * **Technical Debt**: Resolved once code has been refactored properly with maintainability in mind.
 
