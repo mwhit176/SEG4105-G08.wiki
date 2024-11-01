@@ -75,12 +75,33 @@ Rationale: The project currently has 82.5 story points total. Since we lost one 
 | Delayed Project Start | Fatemeh Omidi | Ensure that the product owner and scrum master keep in mind the delayed project start negotiating scope if there is not enough time to complete the project |
 
 ## Risk Timeline
-| **Sprint** | **Risk** | **Deadline** |
+**Sprint 1**
+| **Risk** | **Description** | **Deadline** |
 | -------- | -------- | -------- |
-|Sprint 1 | | |
-|Sprint 1 | | |
-|Sprint 1 | | |
-|Sprint 1 | | |
+|Third-Party API Integration |Conduct compatibility checks and establish basic API integration |End of sprint 1|
+|Technical Debt |Review the old codebase and document areas needing refactoring |End of Sprint 1 |
+|Miscommunication Between Team Members |Setup documentation standards, get our stand up meeting times established |Start of sprint 1 |
+|Dependency on External Tools |Complete environment setup |Start of sprint 1 |
+|Limited Domain Knowledge of Chess |Learn chess properly (if needed) |Start of sprint 1 |
+
+**Sprint 2**
+| **Risk** | **Description** | **Deadline** |
+| -------- | -------- | -------- |
+|Third-Party API Integration |Begin integrating advanced game features using the API |End of sprint 2 |
+|Technical Debt |Begin prioritized refactoring based on experience after Sprint 1  and make small updates. | End of sprint 2|
+|Incomplete Testing|Define critical test cases and initiate testing on high-priority features |End of sprint 2 |
+|Changes in Team Member Availability|Ensure all members are still on task and nothing needs to be moved around (unless requested) |Start of sprint 2|
+
+**Sprint 3**
+| **Risk** | **Description** | **Deadline** |
+| -------- | -------- | -------- |
+|Third-Party API Integration |Complete final testing and integration fixes for any API-related issues. |end of sprint 3 |
+|Technical Debt |Finish refactoring impacting current features|end of sprint 3 |
+|Incomplete Testing|Complete test cases and conduct final round of testing for any remaining untested areas. |End of sprint 3|
+|Poor Architecture of Original Project|Complete final documentation and adjustments to project structure as previously established when going over technical debt |End of sprint 3 |
+
+
+
 
 ## Dependencies and Triggers
 * **Stockfish API Integration**
