@@ -4,7 +4,7 @@
 Our risk management plan is a detailed documentation of the risks involved in our project that our team has identified as well as a detailed look at our plans mitigate and manage these risks.
 
 ## Risk Inventory
-* **Third-Party API Integration**: There is a potential risk with integrating a third-party chess engine, like Stockfish, that could lead to compatibility issues or interruptions to the development process.
+* **Stockfish API Integration**: There is a potential risk with integrating a third-party chess engine, like Stockfish, that could lead to compatibility issues or interruptions to the development process.
 * **Technical Debt**: The old codebase from the original project might have some outdated or messy code that could slow down progress.
 * **Miscommunication Between Team Members**: Inconsistent communication between team members could lead to misunderstandings about requirements, implementation approaches, or timelines.
 * **Dependency on External Tools**: Using specific versions of Java or external build tools could lead to problems if there are version mismatches or compatibility issues.
@@ -14,7 +14,7 @@ Our risk management plan is a detailed documentation of the risks involved in ou
 ## Risk Breakdown
 For each risk, we outline potential causes, affected areas, and impact severity:
 
-* **Third-Party API Integration**
+* **Stockfish API Integration**
   - **Potential Causes**: Issues with compatibility of the third-party chess engine, API version changes, or problems with third-party servers.
   - **Affected Areas**: Game features relying on the external engine, such as "Play vs AI".
   - **Impact Severity**: High. Integration failure or instability could affect core features and user experience.
