@@ -1,7 +1,7 @@
 # Risk Management
 
 ## Risk Management Objective
-Our Risk Management Plan is a detailed documentation of the risks involved in our project that our team has identified as well as a detailed look at our plans mitigate and manage these risks.
+Our risk management plan is a detailed documentation of the risks involved in our project that our team has identified as well as a detailed look at our plans mitigate and manage these risks.
 
 ## Risk Inventory 
 
@@ -24,3 +24,4 @@ Our Risk Management Plan is a detailed documentation of the risks involved in ou
 ## Resolution Criteria
 
 ## Review and Approval
+Our risk management plan will be sent to and reviewed by the Product Owner for an initial approval. Then we will review our risk timeline at the end of each sprint in orderto reflect on the pregress of our rish mitigation tasks and to ensure that our risk management plan is on track.
