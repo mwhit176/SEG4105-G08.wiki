@@ -27,16 +27,16 @@ Rationale: The project currently has 82.5 story points total. Since we lost one 
 ## Risk Owner Assignments
 
 ## Risk Timeline
-| **Risk** | **Owner** |
-| -------- | -------- |
-| Poor Architecture of Original Project | Matt White |
-| Varying levels of domain knowledge | Juan Ramirez |
-| Java Version Compatibility | Jacob Pilon |
-| Delayed Project Start | Fatemeh Omidi |
+| **Risk** | **Owner** | **Roles** |
+| -------- | -------- | -------- |
+| Poor Architecture of Original Project | Matt White | Ensure proper documentation of original architecture is established. |
+| Varying levels of domain knowledge | Juan Ramirez | See to lack of domain knowledge not slowing down progress of the project. Provide a method for team members to communicate their domain related questions. Ensure product owner keeps in mind this risk when assigning risks |
+| Java Version Compatibility | Tony Tam | Ensure that the Java upgrade takes place and devs can work on the project |
+| Delayed Project Start | Fatemeh Omidi | Ensure that the product owner and scrum master keep in mind the delayed project start negotiating scope if there is not enough time to complete the project |
 
 ## Dependencies and Triggers
 
 ## Resolution Criteria
 
 ## Review and Approval
-Our risk management plan will be sent to and reviewed by the Product Owner for an initial approval. Then we will review our risk timeline at the end of each sprint in order to reflect on the pregress of our rish mitigation tasks and to ensure that our risk management plan is on track.
+Our risk management plan will be sent to and reviewed by the Product Owner for an initial approval. Then we will review our risk timeline at the end of each sprint in order to reflect on the progress of our risk mitigation tasks and to ensure that our risk management plan is on track.
