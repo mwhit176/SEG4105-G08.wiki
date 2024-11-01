@@ -11,6 +11,12 @@
 ## Risk Owner Assignments
 
 ## Risk Timeline
+| **Risk** | **Owner** |
+| -------- | -------- |
+| Poor Architecture of Original Project | Matt White |
+| Varying levels of domain knowledge | Juan Ramirez |
+| Java Version Compatibility | Tony Tam |
+| Delayed Project Start | Fatemeh Omidi |
 
 ## Dependencies and Triggers
 
