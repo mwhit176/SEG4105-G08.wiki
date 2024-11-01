@@ -3,9 +3,58 @@
 ## Risk Management Objective
 Our risk management plan is a detailed documentation of the risks involved in our project that our team has identified as well as a detailed look at our plans mitigate and manage these risks.
 
-## Risk Inventory 
+## Risk Inventory
+* **Third-Party API Integration**: Integrating a third-party chess engine like Stockfish may introduce compatibility issues or disrupt development.
+* **Technical Debt**: Outdated code in the legacy codebase could hinder progress.
+* **Miscommunication Between Team Members**: Inconsistent communication could result in misunderstandings about requirements, approaches, or timelines.
+* **Dependency on External Tools**: Using specific Java versions or build tools may lead to compatibility issues.
+* **Incomplete Testing**: Limited resources or time may prevent thorough testing, potentially introducing bugs post-release.
+* **Changes in Team Member Availability**: Unplanned changes in availability may delay task completion.
+* **Limited Domain Knowledge of Chess**: Some team members may have limited chess knowledge, impacting efficiency.
+* **Poor Architecture of Original Project**: The legacy project structure may require extensive rework, slowing progress.
 
-## Risk Breakdown 
+## Risk Breakdown
+For each risk, we outline potential causes, affected areas, and impact severity:
+
+* **Third-Party API Integration**
+  - **Potential Causes**: Compatibility issues, API changes, or third-party server problems.
+  - **Affected Areas**: Game features reliant on the external engine, e.g., "Play vs AI".
+  - **Impact Severity**: _High_. Integration failure or instability could affect core features and user experience.
+
+* **Technical Debt**
+  - **Potential Causes**: Poor legacy project structure or outdated code.
+  - **Affected Areas**: Code maintainability and ease of adding new features.
+  - **Impact Severity**: _Medium_. Messy code could make new features harder to add and introduce bugs.
+
+* **Miscommunication Between Team Members**
+  - **Potential Causes**: Lack of documentation, differing interpretations of requirements, poor communication.
+  - **Affected Areas**: Task allocation, implementation, deliverable quality.
+  - **Impact Severity**: _Medium_. Miscommunication could lead to redundant work or conflicting changes.
+
+* **Dependency on External Tools**
+  - **Potential Causes**: Issues with Java upgrades or compatibility with other tools.
+  - **Affected Areas**: Build process, team workflow, feature compatibility.
+  - **Impact Severity**: _Medium_. Version mismatches may delay development if environments or tools need reconfiguration.
+
+* **Incomplete Testing**
+  - **Potential Causes**: Limited time or team availability for testing.
+  - **Affected Areas**: Project stability and feature quality.
+  - **Impact Severity**: _High_. Insufficient testing could lead to bugs, impacting user trust.
+
+* **Changes in Team Member Availability**
+  - **Potential Causes**: Personal emergencies, or other unforeseen events.
+  - **Affected Areas**: Task progress and timeline adherence.
+  - **Impact Severity**: _High_. Availability issues could delay or prevent task completion.
+
+* **Limited Domain Knowledge of Chess**
+  - **Potential Causes**: Varied levels of familiarity with chess.
+  - **Affected Areas**: Core game mechanics and rule implementation accuracy.
+  - **Impact Severity**: _Low_. Task assignments and resources will help mitigate knowledge gaps.
+
+* **Poor Architecture of Original Project**
+  - **Potential Causes**: Legacy project organization impedes updates and extensions.
+  - **Affected Areas**: Feature additions and maintainability.
+  - **Impact Severity**: _Medium_. One team member will inspect and improve the architecture, documenting findings.
 
 ## Effort Estimates
 **Poor Architecture of Original Project**: One person is assigned to inspect, document, and rework the existing architecture as needed. \
