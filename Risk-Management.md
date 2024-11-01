@@ -72,9 +72,7 @@ Rationale: Updating the java version of the project should take no more than an 
 Effort: _3-6 additional hours per team member_ \
 Rationale: The project currently has 82.5 story points total. Since we lost one of four sprints, we should expect to achieve about 62 points with the same velocity as a normal starting time. Since we only have 11.5 points of a low priority, we aim to fulfill at least 71 points, so we require a greater velocity than initially anticipated. If we each are expecting to work for 6 hours on our tasks each week, the required time would be roughly 7 hours with the new velocity. The estimate is an additional 1-2 hours of work per sprint week, or 3-6 additional hours per team member over the course of the project.
 
-## Risk Owner Assignments
-
-## Risk Timeline
+## Risk Timeline & Owner Assignments
 | **Risk** | **Owner** | **Roles** |
 | -------- | -------- | -------- |
 | Poor Architecture of Original Project | Matt White | Ensure proper documentation of original architecture is established. |
