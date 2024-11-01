@@ -4,15 +4,14 @@
 Our risk management plan is a detailed documentation of the risks involved in our project that our team has identified as well as a detailed look at our plans mitigate and manage these risks.
 
 ## Risk Inventory
-* **Third-Party API Integration**: Integrating a third-party chess engine like Stockfish may introduce compatibility issues or disrupt development.
-* **Technical Debt**: Outdated code in the legacy codebase could hinder progress.
-* **Miscommunication Between Team Members**: Inconsistent communication could result in misunderstandings about requirements, approaches, or timelines.
-* **Dependency on External Tools**: Using specific Java versions or build tools may lead to compatibility issues.
-* **Incomplete Testing**: Limited resources or time may prevent thorough testing, potentially introducing bugs post-release.
-* **Changes in Team Member Availability**: Unplanned changes in availability may delay task completion.
-* **Limited Domain Knowledge of Chess**: Some team members may have limited chess knowledge, impacting efficiency.
-* **Poor Architecture of Original Project**: The legacy project structure may require extensive rework, slowing progress.
-
+* **Third-Party API Integration**: There is a potential risk with integrating a third-party chess engine, like Stockfish, that could lead to compatibility issues or interruptions to the development process.
+* **Technical Debt**: The old codebase from the original project might have some outdated or messy code that could slow down progress.
+* **Miscommunication Between Team Members**: Inconsistent communication between team members could lead to misunderstandings about requirements, implementation approaches, or timelines.
+* **Dependency on External Tools**: Using specific versions of Java or external build tools could lead to problems if there are version mismatches or compatibility issues.
+* **Incomplete Testing**: Limited time or resources might prevent us from testing all features properly, which could lead to bugs after release.
+* **Changes in Team Member Availability**: Unexpected changes in team members' availability could cause delays in completing tasks.
+* **Limited Domain Knowledge of Chess**: Some team members have less knowledge about chess, which might make it harder to work efficiently on game features.
+* **Poor Architecture of Original Project**: The existing project structure might need significant rework, which could slow down progress.
 ## Risk Breakdown
 For each risk, we outline potential causes, affected areas, and impact severity:
 
