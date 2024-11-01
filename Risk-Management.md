@@ -69,10 +69,14 @@ Rationale: The project currently has 82.5 story points total. Since we lost one 
 ## Risk Owner Assignments
 | **Risk** | **Owner** | **Roles** |
 | -------- | -------- | -------- |
-| Poor Architecture of Original Project | Matt White | Ensure proper documentation of original architecture is established. |
-| Varying levels of domain knowledge | Juan Ramirez | See to lack of domain knowledge not slowing down progress of the project. Provide a method for team members to communicate their domain related questions. Ensure product owner keeps in mind this risk when assigning risks |
-| Java Version Compatibility | Tony Tam | Ensure that the Java upgrade takes place and devs can work on the project |
-| Delayed Project Start | Fatemeh Omidi | Ensure that the product owner and scrum master keep in mind the delayed project start negotiating scope if there is not enough time to complete the project |
+| Poor Architecture of Original Project | Tony Tam | Lead Developer .Ensure proper documentation of original architecture is established. |
+| Varying levels of domain knowledge | Juan Ramirez | Scrum Master .See to lack of domain knowledge not slowing down progress of the project. Provide a method for team members to communicate their domain related questions. Ensure product owner keeps in mind this risk when assigning risks |
+| Java Version Compatibility | Juan Ramirez | Scrum Master. Ensure that the Java upgrade takes place and devs can work on the project |
+| Delayed Project Start | Fatemeh Omidi | Developer . Ensure that the product owner and scrum master keep in mind the delayed project start negotiating scope if there is not enough time to complete the project |
+| Stockfish API Integration | Jacob Pilon | Developer . Lead development of stockfish integration. Ensure along with product owner that related tasks get deserved priority. |
+| Incomplete Testing | Matt White | Product Owner. Perform testing feasibility assessment. |
+| Technical Debt | Tony Tam | Developer . Track technical debt accumulated along with the developers. |
+| Dependency on External Tools | Jacob Pilon | Developer. Maintain an understanding of the dependencies incurred by the team and place mitigation strategies if one is probable to fail. |
 
 ## Risk Timeline
 **Sprint 1 (October 25th - November 1st)**
