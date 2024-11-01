@@ -76,36 +76,36 @@ Rationale: The project currently has 82.5 story points total. Since we lost one 
 
 ## Dependencies and Triggers
 * **Third-Party API Integration**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**: Completion of API research, validation of API compatibility, and successful integration testing.
+  - **Triggers**: API update notifications, server downtime, or incompatibility issues identified during integration..
 
 * **Technical Debt**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**: Existing code review and refactoring tasks, existing knowledge of old codebase.
+  - **Triggers**: Poor code reviews or persistent bugs that are caused by technical debt.
 
 * **Miscommunication Between Team Members**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**: Project documentation, clear task definitions, and consistent communication channels (e.g., Discord, standups, labs, tutorials).
+  - **Triggers**: Missed deadlines, conflicting code merges, or unclear requirement updates may indicate breakdowns in communication. Which should lead to a team meeting to discuss further.
 
 * **Dependency on External Tools**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**: All team members using consistent Java versions (Java 8) and other compatible tools.
+  - **Triggers**: Tool updates or incompatibility warnings (not using Java 8/Eclipse), or issues with specific Java features in the code.
 
 * **Incomplete Testing**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**:  Defined test cases, team members assigned to testing tasks, and sufficient time allocation for QA.
+  - **Triggers**: Missed testing milestones or bugs that arise during development.
 
 * **Changes in Team Member Availability**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**: Assignment of critical tasks to primary and backup team members, tickets are well documented to ease handoffs.
+  - **Triggers**: Personal emergencies, schedule changes, or frequent delays on assigned tasks..
 
 * **Limited Domain Knowledge of Chess**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**: knowledge of chess rules, assigning tasks based on team member's experience.
+  - **Triggers**: Prolonged development times on chess-specific features or frequent rule misunderstandings.
 
 * **Poor Architecture of Original Project**
-  - **Dependencies**: .
-  - **Triggers**: .
+  - **Dependencies**: Documentation of the existing architecture, refactoring efforts, and team feedback on current design issues.
+  - **Triggers**: Difficulty in implementing new features or persistent bugs tied to the old structure..
 
 ## Resolution Criteria
 * **Third-Party API Integration**: Resolved when the third-party engine is successfully integrated and tested under various conditions, and stable without errors for at minimum 2 sprints.
