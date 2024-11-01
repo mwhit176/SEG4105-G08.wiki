@@ -9,7 +9,6 @@ Our risk management plan is a detailed documentation of the risks involved in ou
 * **Miscommunication Between Team Members**: Inconsistent communication between team members could lead to misunderstandings about requirements, implementation approaches, or timelines.
 * **Dependency on External Tools**: Using specific versions of Java or external build tools could lead to problems if there are version mismatches or compatibility issues.
 * **Incomplete Testing**: Limited time or resources might prevent us from testing all features properly, which could lead to bugs after release.
-* **Changes in Team Member Availability**: Unexpected changes in team members' availability could cause delays in completing tasks.
 * **Limited Domain Knowledge of Chess**: Some team members have less knowledge about chess, which might make it harder to work efficiently on game features.
 * **Poor Architecture of Original Project**: The existing project structure might need significant rework, which could slow down progress.
 ## Risk Breakdown
@@ -39,11 +38,6 @@ For each risk, we outline potential causes, affected areas, and impact severity:
   - **Potential Causes**: Limited time or team availability for testing.
   - **Affected Areas**: Feature quality and overall stability of the project.
   - **Impact Severity**: High. Not testing enough could lead to bugs and reduce user trust in the product.
-
-* **Changes in Team Member Availability**
-  - **Potential Causes**: Personal emergencies or other unexpected events can lead to a decrease in availability.
-  - **Affected Areas**: Progress on tasks, potentially causing delays in deliverables.
-  - **Impact Severity**: High. Unexpected availability issues could result in delayed work or incomplete tasks, affecting the project timeline.
 
 * **Limited Domain Knowledge of Chess**
   - **Potential Causes**: Different levels of familiarity with chess among team members, which could lead to inefficiency in implementing game features.
