@@ -15,7 +15,7 @@ The method that we use for tracking the status of each task in our JIRA is as fo
 ## Dependencies and Blockers
 | Issue  | Blockers |
 | ------------- | ------------- |
-|  CAI-22 Stockfish Move Execution |  CAI-41 Generate Chess Notation after each Move<br>CAI-22 Stockfish Move Execution \ CAI-24 Select Stockfish Difficulty \ CAI-42 Add Difficulty Selection for "Play vs AI"\|
+|  CAI-22 Stockfish Move Execution |  CAI-41 Generate Chess Notation after each Move<br>CAI-22 Stockfish Move Execution<br>CAI-24 Select Stockfish Difficulty<br>CAI-42 Add Difficulty Selection for "Play vs AI"|
 | Content Cell  | Content Cell  |
 ## Acceptance Criteria Verification
 
