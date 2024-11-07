@@ -11,34 +11,34 @@ What could be improved: Communication between members. Collaboration when needin
 
 # Sprint 2
 *Retro*
-What went well:
-What could be improved:
-What was impeding completion:
+* What went well:
+* What could be improved:
+* What was impeding completion:
 
 *Review*
-Story points completed:
-Story points being brought to next sprint:
-Final grade:
+* Story points completed:
+* Story points being brought to next sprint:
+* Final grade:
 
 # Sprint 3
 *Retro*
-What went well:
-What could be improved:
-What was impeding completion:
+* What went well:
+* What could be improved:
+* What was impeding completion:
 
 *Review*
-Story points completed:
-Story points being brought to next sprint:
-Final grade:
+* Story points completed:
+* Story points being brought to next sprint:
+* Final grade:
 
 # Sprint 4
 *Retro*
-What went well:
-What could be improved:
-What was impeding completion:
+* What went well:
+* What could be improved:
+* What was impeding completion:
 
 *Review*
-Story points completed:
-Story points being brought to next sprint:
-Final grade:
+* Story points completed:
+* Story points being brought to next sprint:
+* Final grade:
 
