@@ -2,6 +2,8 @@
 ## Sprint Goal
 
 ## Sprint Tasks and Assignments
+ Implemented method for tracking the status of each task (e.g., "To Do," "In Progress," "Done") to monitor progress. How it is maintained and regularly updated in the chosen tool (e.g., JIRA) to reflect real-time progress.
+The method that we use for tracking the status of each task in our JIRA is as follows. Every task that is assigned in each sprint is put into the "To Do" status. Tasks in this status are ones that should be done this sprint but haven't been started yet. The next status is the "In Progress" status. This is where we put the tasks that we have started from the "To Do" status. The third status is the "In Review" status. This is what we assign to tasks that are finished and require a review from other team members and the product owner. The final status for our tasks is the "Done" status. Once each task has been reviewed and successfully merged into the project we move the task to the "Done" status in order to indicate that it has been completed and no other work needs to be done for it. The statuses of the task are updated by the developer when they think the work that they've done for a task is good enough to be placed in that status. In a case where the developer has forgotten to change the status of their task these are done by the Sprint Manager or Product Owner after some communication with the developer.
 
 ## Task Progress Tracking
 
