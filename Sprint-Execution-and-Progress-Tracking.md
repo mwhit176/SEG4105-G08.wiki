@@ -19,6 +19,7 @@ The method that we use for tracking the status of each task in our JIRA is as fo
 | CAI-21 Implement Chess Notation Tracking  | CAI-41 Generate Chess Notation after each Move<br>CAI-8 Implement Piece Promotion |
 | CAI-42 Add Difficulty Selection for "Play vs AI" | CAI-4 Implement "Play vs AI" Button and AI Mode Layout |
 | CAI-24 Select Stockfish Difficulty | CAI-4 Implement "Play vs AI" Button and AI Mode Layout<br>CAI-42 Add Difficulty Selection for "Play vs AI" |
+
 Some blockers that could impact sprint progress are: team members not completing work on time, time constraints, difficulties with integrating stockfish, difficulties in implementing UI.
 Some contingency plans or support strategies we have for team members completing work on time is communicating more with eachother about the issues that are preventing the work to be done as well as being more strict in terms of ensuring the work is being done and the proper time and effort is being allocated to the completion of these tasks.
 
