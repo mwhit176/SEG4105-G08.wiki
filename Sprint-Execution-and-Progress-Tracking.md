@@ -28,6 +28,27 @@ The method that we use for tracking the status of each task in our JIRA is as fo
 
 ## Effort Estimates
 
+The effort estimates for each task are as follows:
+
+**CAI-13: As a player, I want to be able play a full game of Chess**
+- CAI-12: Implement Dead Position Draw Condition - 5 story points
+- CAI-8: Implement Piece Promotion - 5 story points
+- CAI-9: Implement Stalemate - 5 story points
+- CAI-11: Implement 50 Move Rule Draw Condition - 5 story points
+- CAI-39: Allow message in draw function call - 1 story point
+- CAI-40: Reset King X and Y values between games - 2 story points
+
+**CAI-19: As a player, I want to be able to play against an AI**
+- CAI-20: Download Stockfish Executable - 1 story point
+- CAI-24: Select Stockfish Difficulty - 2 story points
+- CAI-41: Generate Chess Notation after each Move - 7 story points
+- CAI-21: Implement Chess Notation Tracking - 5 story points
+- CAI-22: Stockfish Move Execution - 5 story points
+
+**CAI-15: As a user, I want to be able to navigate the UI/UX easily**
+- CAI-42: Add Difficulty Selection for "Play vs AI" - 3 story points
+- CAI-4: Implement "Play vs AI" Button and AI Mode Layout - 5 story points
+
 ## Burndown Chart
 
 ## Daily Stand-Up Summaries
