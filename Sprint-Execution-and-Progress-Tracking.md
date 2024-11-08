@@ -1,5 +1,6 @@
 # Sprint Execution and Progress Tracking
 ## Sprint Goal
+Finish the Chess Mechanics epic, work on Stockfish integration and AI related UI.
 
 ## Sprint Tasks and Assignments
 The tasks we allocated for this sprint are as follows:
