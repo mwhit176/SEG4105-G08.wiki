@@ -11,14 +11,15 @@ What could be improved: Communication between members. Collaboration when needin
 
 # Sprint 2
 *Retro*
-* What went well:
-* What could be improved:
-* What was impeding completion:
+* What went well: More tickets were picked up. There was more communication between team members.
+* What could be improved: Distribution of work done. Since most team members finished their tasks toward the end of the sprint tasks blocking other 
+tickets were not resolved. This caused some tickets to roll over to next sprint. Similarly it caused tickets that needed changes to be pushed to next sprint.
+* What was impeding completion: Stockfish setup tasks blocked a couple tickets slowing down parallel work.
 
 *Review*
-* Story points completed:
-* Story points being brought to next sprint:
-* Final grade:
+* Story points completed: 21
+* Story points being brought to next sprint: 30
+* Final grade: 6/10. In future sprint we will take under consideration less tasks to accommodate the capacity of the team.
 
 # Sprint 3
 *Retro*
@@ -31,14 +32,4 @@ What could be improved: Communication between members. Collaboration when needin
 * Story points being brought to next sprint:
 * Final grade:
 
-# Sprint 4
-*Retro*
-* What went well:
-* What could be improved:
-* What was impeding completion:
-
-*Review*
-* Story points completed:
-* Story points being brought to next sprint:
-* Final grade:
 
