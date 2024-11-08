@@ -25,3 +25,12 @@ Progress is going good. We have completed the majority of sprint 1 now and have 
 # November 6th 2024
 Quick meeting during the lab. No blockers, not much to update on. Team is focused on getting this week's deliverable completed.
 
+# November 8th 2024 (Start of sprint 3)
+
+Like last week we have some left over tickets yet to be completed. Large implementations will take longer than expected for some devs. We will be adapting accordingly to ensure we dont overload the team. Those that are still stuck on last week’s tasks will be assigned minimal story point tasks.
+
+Blockers wise it simply came down to a lack of time and focusing on other classes and assignments. Code issues have more or less been constant but as always we are improving with the code base.
+
+Will see what the weekend has in store. Retro went well, improving.
+
+
