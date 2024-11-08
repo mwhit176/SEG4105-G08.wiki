@@ -56,7 +56,7 @@ The effort estimates for each task are as follows:
 ![image](https://github.com/user-attachments/assets/fa74eb00-123b-492c-b0ad-630441b0a80d)
 
 ### Sprint 2 Burndown Chart
-https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/reports/burndown?source=overview
+![image](https://github.com/user-attachments/assets/8723fb43-6cb2-4db1-972d-04c2d2078708)
 
 _Please note that sprint 2 was not completed at the time of writing this document_
 
