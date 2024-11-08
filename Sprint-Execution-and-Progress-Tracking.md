@@ -77,6 +77,7 @@ In sprint 1 and 2 we can also observe a lot of work not being completed. Part of
 ![image](https://github.com/user-attachments/assets/9ac66c2b-a81d-407e-8687-05f031f94ba9)
 
 ## Daily Stand-Up Summaries
+View our daily stand-ups [here](https://github.com/mwhit176/SEG4105-G08/wiki/Daily-stand%E2%80%90up-notes)
 
 ## Dependencies and Blockers
 | Issue  | Dependencies|
@@ -99,6 +100,7 @@ To ensure that each task meets its defined acceptance criteria, the following pr
 - **Documentation**: Verification results, including test outcomes and reviewer notes, are documented in JIRA under the respective task. This provides the traceability of the verification process.
 
 ## Sprint Review and Retrospective Preparation
+View our Sprint reviews and retrospectives [here](https://github.com/mwhit176/SEG4105-G08/wiki/Sprint-Review-and-Retro)
 
 ## Stakeholder Feedback and Approval
 To align the deliverables with stakeholder expectations and ensure quality, the following approach is taken:
