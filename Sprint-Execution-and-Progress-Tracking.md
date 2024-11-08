@@ -104,7 +104,11 @@ To ensure that each task meets its defined acceptance criteria, the following pr
 To align the deliverables with stakeholder expectations and ensure quality, the following approach is taken:
 
 - **Regular Updates to Product Owner**: Throughout the sprint, we keep the Product Owner informed with regular updates. This allows us to get early feedback and make sure our work is on track with project goals.
+
 - **Weekly Lab Meetings with TA**: We also meet with the TA in the lab each week to show our sprint progress, get feedback, and address any issues as they come up.
+
 - **Feedback Collection**: Stakeholders give feedback in the sprint review meeting. We organize their feedback by priority, and any critical points that impact the project’s scope or quality are handled right away.
+
 - **Approval**: Once we address all feedback, we get formal approval from the Product Owner to mark tasks as "Done," ensuring stakeholders are happy with the quality and functionality.
+
 - **Continuous Improvement**: Stakeholder feedback is also reviewed in the sprint retrospective. This helps us improve our process and outcomes for future sprints.
