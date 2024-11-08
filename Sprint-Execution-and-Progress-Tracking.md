@@ -90,6 +90,13 @@ Some blockers that could impact sprint progress are: team members not completing
 Some contingency plans or support strategies we have for team members completing work on time is communicating more with eachother about the issues that are preventing the work to be done as well as being more strict in terms of ensuring the work is being done and the proper time and effort is being allocated to the completion of these tasks.
 
 ## Acceptance Criteria Verification
+To ensure that each task meets its defined acceptance criteria, the following process is followed:
+
+- **Definition of Acceptance Criteria**: Every user story in the sprint has specific acceptance criteria clearly defined before the task is started. These criteria are used as the benchmark for completion.
+- **Verification Steps**: For each task, the developer must perform a self-check to ensure all acceptance criteria are met. This peer review is conducted through a Pull Request (PR) in GitHub, where team members check the code and provide comments directly under the PR for further improvements if needed.
+
+- **Product Owner Review**: Once the peer review is complete, the Product Owner reviews the completed task to ensure it meets all acceptance criteria. If any gaps are identified, the task is moved back to "In Progress" for corrections.
+- **Documentation**: Verification results, including test outcomes and reviewer notes, are documented in JIRA under the respective task. This provides the traceability of the verification process.
 
 ## Sprint Review and Retrospective Preparation
 
