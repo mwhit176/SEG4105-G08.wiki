@@ -52,6 +52,30 @@ The effort estimates for each task are as follows:
 
 ## Burndown Chart
 
+### Sprint 1 Burndown Chart
+![image](https://github.com/user-attachments/assets/fa74eb00-123b-492c-b0ad-630441b0a80d)
+
+### Sprint 2 Burndown Chart
+https://seg4105-group-g08.atlassian.net/jira/software/projects/CAI/boards/1/reports/burndown?source=overview
+
+_Please note that sprint 2 was not completed at the time of writing this document_
+
+In sprint 1 and sprint 2 we observe that the majority of the work is completed at the end of the sprint. Since we are working in small sprints and team members are not working everyday on the project it makes sense a lot of the work is completed in bulk. Since the team is made up of students it makes sense that a majority of the work is done before the end of sprint since it is likely that they were focusing on responsibilities for other classes at the start of the sprint with a closer deadline. 
+
+In sprint 1 and 2 we can also observe a lot of work not being completed. Part of the reason for this is a quirk of the way story points were assigned in Jira. The user stories and tasks both had story points assigned to them so the amount of story point was doubled (because the user stories were the sum of the tasks). In the tables below you can view the amount of story points completed and not completed. In order to prevent this for the last sprint story points estimations was removed for use stories. However some work was still not completed for both sprints. This is a consequence of the reduced time frame the team is working under due to missing one sprint. In order to mitigate this while still achieving the project goals in the next sprint we will focus on the most important project features and we will leave nice to have user stories out of scope (user statistics, and UI enhancements).
+
+**Sprint 1 Incomplete Issues**
+![image](https://github.com/user-attachments/assets/7c36972d-52a9-4cdb-a2c5-76848733cc44)
+
+**Sprint 1 Completed Issues**
+![image](https://github.com/user-attachments/assets/0b5ff75d-2dc3-499c-aa6a-4bb68a8ef9fc)
+
+**Sprint 2 Incomplete Issues**
+![image](https://github.com/user-attachments/assets/916545f3-8b56-41f7-a612-47ab39960b10)
+
+**Sprint 2 Completed Issues**
+![image](https://github.com/user-attachments/assets/9ac66c2b-a81d-407e-8687-05f031f94ba9)
+
 ## Daily Stand-Up Summaries
 
 ## Dependencies and Blockers
