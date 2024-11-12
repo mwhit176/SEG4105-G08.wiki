@@ -33,4 +33,17 @@ Blockers wise it simply came down to a lack of time and focusing on other classe
 
 Will see what the weekend has in store. Retro went well, improving.
 
+# November 8th 2024 (Start of sprint 3)
+
+Like last week we have some left over tickets yet to be completed. Large implementations will take longer than expected for some devs. We will be adapting accordingly to ensure we dont overload the team. Those that are still stuck on last week’s tasks will be assigned minimal story point tasks.
+
+Blockers wise it simply came down to a lack of time and focusing on other classes and assignments. Code issues have more or less been constant but as always we are improving with the code base.
+
+Will see what the weekend has in store. Retro went well, improving.
+
+
+# November 11th
+
+Progress checkup over the weekend. Good news we managed to complete one of our user stories. PR was merged before and momentum is a few points behind expected results however nothing concerning. Tasks have been progressing well with the team chipping away from day to day.
+
 
