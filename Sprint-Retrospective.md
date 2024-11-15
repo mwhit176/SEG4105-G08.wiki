@@ -36,3 +36,8 @@ A bottleneck that slowed us down during the project ended up being the weekly me
 # Actions Items for Continuous Improvement
 
 # Stakeholder Feedback Integration
+The Product Owner's expectations for this project was to have a complete chess game with all the rules implemented so it's possible to play a full game of chess with the proper rules and features in a user friendly manner.
+
+In terms of work delivery the Product Owner expected work to be delivered in a timely manner and be able to see progress changes in a week to week manner.
+
+Some adjustments that will be made to meet the Product Owner's expectations is improving the GUI. Making the GUI more user friendly. Another change we plan to make is how we structure the sprints. In order to facilitate the timely delivery of work we will have more frequent meetings to ensure that the team members are on task and on track to delivering their work on time.
