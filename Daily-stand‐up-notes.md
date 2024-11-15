@@ -46,4 +46,7 @@ Will see what the weekend has in store. Retro went well, improving.
 
 Progress checkup over the weekend. Good news we managed to complete one of our user stories. PR was merged before and momentum is a few points behind expected results however nothing concerning. Tasks have been progressing well with the team chipping away from day to day.
 
+# November 13th 
+
+More PRs coming in. Majority of tasks have been completed. Large ones are being worked on and hopefully will be completed by the end of the weekend. We are having issues getting stockfish to work properly however will hopefully be resolved by the end of the week. Features are being finalized and some teammembers can help out with existing tickets
 
