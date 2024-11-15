@@ -9,6 +9,10 @@ Sprint 3 is when it all came together. We managed to finish 2 of our main tasks,
 
 # Challenges and Obstacles
 
+During this sprint, one of our most significant challenges was that there were several blocking issues which needed to be finished one at a time, and the assignment of these tasks caused for some people to be completely blocked on completing tasks. We resolved this challenge by communicating and pair programming on blocking issues.
+Another issue was the availability of team members - there were some instances of team members who were unexpectedly unable to work for significant portions of the sprint. This type of challenge sometimes can't be avoided; we addressed the issue by handing off work to those with less assigned in the sprint.
+The code review process was relatively slow, so some critical code was not merged as fast as desired. This is primarily due to external responsibilities to the project. This resulted in some tasks bleeding into the next sprint. 
+
 # Team Collaboration and Dynamics
 Team collaboration was generally good, however like everything we faced some challenges. Some of the strengths of the team were:
 * Open channels for help. The team had many channels of communications where team members could ask questions and team members were frequently happy to help each other out.
