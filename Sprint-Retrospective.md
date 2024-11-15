@@ -34,6 +34,12 @@ The sprint planning and task tracking portions of our project were efficient. We
 A bottleneck that slowed us down during the project ended up being the weekly meetings. I think we should've had meetings a little more frequently. While daily stand-ups would've been more often than necessary, I think 2-3 times a week would be enough. An issue we had is that since we only meet once a week we didn't have enough communication with each other leading to missed deadlines and lack of knowledge about the progress on each task.
 
 # Actions Items for Continuous Improvement
+| **Action Item Id**   | **Resposible**                        | **Description**                                 | 
+|--------------|----------------------------------|--------------------------------------------------|
+| AI-1  | Matt White | Reduce number of blocking issues. Perform pair programming in order to make handoff between tickets smoother and to solve blocking tickets faster  | 
+| AI-2 | Juan Ramirez | Speed up code reviews to reduce carryover between sprints. Implement a joint review sessions, or include a deadline for code rivews, or some other method to encourage accountability |
+| AI-3 | Tony Tam | During sprint planning sessions ensure team unavailabilities are identified before the sprint in order to reduce issues during sprint execution |
+
 
 # Stakeholder Feedback Integration
 The Product Owner's expectations for this project was to have a complete chess game with all the rules implemented so it's possible to play a full game of chess with the proper rules and features in a user friendly manner.
