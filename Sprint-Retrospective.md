@@ -24,7 +24,9 @@ If we were to do more sprints there are a couple suggested changes:
 
 # Process Evaluation
 In our project we decided that instead of daily stand-ups that we'd do weekly meetings as a sort of progress check and blocker identification session. This was due to the busy schedules of the team members.
+
 The sprint planning and task tracking portions of our project were efficient. We managed to allocate work easily and the JIRA we had in place for tracking our tasks was easy to use and it quickly tells you the status of each task. It also made it very easy to assign tasks and add additional relevant information in the descriptions of each task.
+
 A bottleneck that slowed us down during the project ended up being the weekly meetings. I think we should've had meetings a little more frequently. While daily stand-ups would've been more often than necessary, I think 2-3 times a week would be enough. An issue we had is that since we only meet once a week we didn't have enough communication with each other leading to missed deadlines and lack of knowledge about the progress on each task.
 
 # Actions Items for Continuous Improvement
