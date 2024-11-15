@@ -10,6 +10,17 @@ Sprint 3 is when it all came together. We managed to finish 2 of our main tasks,
 # Challenges and Obstacles
 
 # Team Collaboration and Dynamics
+Team collaboration was generally good, however like everything we faced some challenges. Some of the strengths of the team were:
+* Open channels for help. The team had many channels of communications where team members could ask questions and team members were frequently happy to help each other out.
+* Clear role clarity. Generally each team member sticked to their responsibilities not overstepping and causing problems for the larger project as a whole.
+* Task coordination. Excluding the speed of code review, which is discussed later, the backlog and sprint process made It easy for coordination between team members on tasks.
+The challenges faced in terms of team collaboration where:
+* Slow progress of code reviews. The time it took for code to be reviewed, issues to be addressed, and code to be finally merged was slow. This caused for tickets to bleed into the start of the next sprint even blocking some important tasks.
+* Team members having drastically different schedules due to participating in different classes made scheduling outside of lab, tutorial and class time challenging due to lack of overlap
+If we were to do more sprints there are a couple suggested changes:
+* Place a deadline on code reviews to be closed by. Having a deadline after submittal will encourage reviewers and developers to close the reviews as quickly as possible.
+* Another possible solutions would be to make code reviews joint sessions where developers by the end of the meeting should have closed the ticket, unless major changes are required.
+* Keep meetings short with clear goals in order to make most of the small time team members have free in common.
 
 # Process Evaluation
 
